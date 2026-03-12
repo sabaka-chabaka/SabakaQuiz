@@ -1,0 +1,11 @@
+class Question{
+    string text;
+    string[] options;
+    int correctIndex;
+    
+    void Question(string textIn, string[] optionsIn, int correctIndexIn) {
+        text = textIn;
+        options = optionsIn;
+        correctIndex = correctIndexIn;
+    }
+}

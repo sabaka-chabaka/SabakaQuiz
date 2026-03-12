@@ -1,0 +1,7 @@
+{
+  "name": "Quiz",
+  "version": "1.0.0",
+  "entry": "main.sabaka",
+  "sre_target": "1.0",
+  "dlls": []
+}

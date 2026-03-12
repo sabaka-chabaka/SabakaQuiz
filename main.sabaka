@@ -1,0 +1,38 @@
+import "question.sabaka";
+import "base/list.sabaka";
+import "base/int.sabaka";
+
+List<Question> questions = new List<Question>();
+
+questions.push_back(new Question("What is the capital of France?", ["Paris", "London", "Berlin", "Madrid"], 0));
+questions.push_back(new Question("What is 2 + 2?", ["3", "4", "5", "6"], 1));
+questions.push_back(new Question("What is the largest planet in our solar system?", ["Earth", "Mars", "Jupiter", "Saturn"], 2));
+questions.push_back(new Question("Which country gifted the Statue of Liberty to the USA?", ["France", "Germany", "Italy", "Spain"], 0));
+questions.push_back(new Question("What is the hardest natural substance on Earth?", ["Gold", "Iron", "Diamond", "Quartz"], 2));
+questions.push_back(new Question("In which year did World War II end?", ["1943", "1945", "1950", "1939"], 1));
+questions.push_back(new Question("Which element has the atomic symbol 'O'?", ["Gold", "Oxygen", "Osmium", "Silver"], 1));
+questions.push_back(new Question("Who painted the Mona Lisa?", ["Van Gogh", "Picasso", "Da Vinci", "Monet"], 2));
+questions.push_back(new Question("What is the smallest prime number?", ["0", "1", "2", "3"], 2));
+questions.push_back(new Question("Which ocean is the largest on Earth?", ["Atlantic", "Indian", "Arctic", "Pacific"], 3));
+questions.push_back(new Question("How many continents are there?", ["5", "6", "7", "8"], 2));
+questions.push_back(new Question("Which gas do plants absorb from the atmosphere?", ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"], 2));
+questions.push_back(new Question("What is the capital of Japan?", ["Seoul", "Beijing", "Bangkok", "Tokyo"], 3));
+
+print("Welcome to the quiz!");
+
+foreach(Question q in questions.values){
+    print(q.text);
+    for(int i = 0; i < q.options.length; i = i + 1){
+        print(i + 1 + ". " + q.options[i]);
+    }
+
+    print("Enter answer number");
+    string answer = input();
+
+    int answerNum = parseInt(answer);
+    if (answerNum - 1 == q.correctIndex) {
+        print("Correct!");
+    } else {
+        print("Wrong! The correct answer is " + q.options[q.correctIndex]);
+    }
+}

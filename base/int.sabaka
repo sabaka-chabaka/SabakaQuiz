@@ -1,0 +1,16 @@
+int parseInt(string s) {
+    int result = 0;
+    int i = 0;
+    while (i < s.length) {
+        string c = s[i];
+        int d = 0;
+        if (c == "1") { d = 1; } if (c == "2") { d = 2; }
+        if (c == "3") { d = 3; } if (c == "4") { d = 4; }
+        if (c == "5") { d = 5; } if (c == "6") { d = 6; }
+        if (c == "7") { d = 7; } if (c == "8") { d = 8; }
+        if (c == "9") { d = 9; }
+        result = result * 10 + d;
+        i = i + 1;
+    }
+    return result;
+}
