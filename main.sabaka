@@ -18,16 +18,30 @@ questions.push_back(new Question("How many continents are there?", ["5", "6", "7
 questions.push_back(new Question("Which gas do plants absorb from the atmosphere?", ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"], 2));
 questions.push_back(new Question("What is the capital of Japan?", ["Seoul", "Beijing", "Bangkok", "Tokyo"], 3));
 
+void printLine(){
+    print("--------------------------------------------------");
+}
+
+void printHeader(){
+    print("");
+    print("--------------------------------------------------");
+    print("");
+}
+
 print("Welcome to the quiz!");
 
 foreach(Question q in questions.values){
+    printHeader();
     print(q.text);
     for(int i = 0; i < q.options.length; i = i + 1){
         print(i + 1 + ". " + q.options[i]);
     }
 
+
     print("Enter answer number");
     string answer = input();
+
+    printLine();
 
     int answerNum = parseInt(answer);
     if (answerNum - 1 == q.correctIndex) {
